@@ -132,13 +132,11 @@ A cutting-edge real estate platform leveraging virtual reality technology, allow
 ---
 
 ## 🤝 Let's Connect
-💼 **LinkedIn:** [Your LinkedIn URL]
+💼 **LinkedIn:** [https://www.linkedin.com/tambajoycelineatim](https://www.linkedin.com/tambajoycelineatim)
 
-🔗 **Portfolio:** [Your Portfolio Website URL]
+💻 **GitHub:** [https://www.github.com/Tamnajoyce](https://www.github.com/Tamnajoyce)
 
-💻 **GitHub:** [Your GitHub Profile URL]
-
-✉️ **Email:** [your.email@example.com]
+✉️ **Email:** [tjoycebestatim@gmail.com](mailto:tjoycebestatim@gmail.com)
 
 ---
 
