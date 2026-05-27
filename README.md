@@ -37,7 +37,7 @@ I approach product design with a focus on:
 ## 🛠 Tools & Skills
 
 ### 🎨 Design Tools
-Figma • Adobe XD • Sketch • Protopie • Adobe Creative Suite
+Figma • Adobe Photoshop • Sketch • Dia 
 
 ### 💡 Design Disciplines
 UX/UI Design • Interaction Design • Wireframing • Prototyping • User Research • Information Architecture • Design Systems
